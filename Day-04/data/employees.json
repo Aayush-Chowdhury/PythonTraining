@@ -1,0 +1,74 @@
+[
+  {
+    "employee_id": 1,
+    "name": "Arun",
+    "department": "IT",
+    "contact": {
+      "email": "arun@example.com",
+      "city": "Kochi"
+    },
+    "skills": [
+      "SQL",
+      "Python"
+    ]
+  },
+  {
+    "employee_id": 2,
+    "name": "Rahul",
+    "department": "HR",
+    "contact": {
+      "email": "rahul@example.com",
+      "city": "Pune"
+    },
+    "skills": [
+      "Excel"
+    ]
+  },
+  {
+    "employee_id": 3,
+    "name": "Priya",
+    "department": "IT",
+    "contact": {
+      "email": "priya3@example.com",
+      "city": "Chennai"
+    },
+    "skills": [
+      "SQL"
+    ]
+  },
+  {
+    "employee_id": 4,
+    "name": "Anjali",
+    "department": "Finance",
+    "contact": {
+      "email": null,
+      "city": "Kochi"
+    },
+    "skills": [
+      "Excel"
+    ]
+  },
+  {
+    "employee_id": 5,
+    "name": "Priya",
+    "department": "IT",
+    "contact": {
+      "email": "priya5@example.com",
+      "city": "Bengaluru"
+    },
+    "skills": [
+      "SQL",
+      "Python"
+    ]
+  },
+  {
+    "employee_id": 6,
+    "name": "Neha",
+    "department": null,
+    "contact": {
+      "email": "neha@example.com",
+      "city": "Pune"
+    },
+    "skills": []
+  }
+]
