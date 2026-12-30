@@ -1,0 +1,7 @@
+employee_id,name,department,salary,hired_on,manager_id,source_line
+3,Priya,IT,45000,2025-01-06,,2
+2,Rahul,HR,30000,2025-01-20,,3
+1,Arun, it ,35000,2025-02-10,3,4
+4,Anjali,Finance,,2025-03-03,,5
+5,Priya,IT,45000,2025-02-10,3,6
+6,Neha,,32000,2025-04-01,2,7

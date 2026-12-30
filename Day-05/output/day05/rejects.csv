@@ -1,0 +1,4 @@
+employee_id,name,department,salary,hired_on,manager_id,source_line,reason
+7,Ravi,Fiance,38000,2025-03-01,,9,unknown department: Fiance
+8,Mira,HR,-10,2025-03-01,,10,negative salary
+9,Dev,IT,28000,2025-02-30,3,11,invalid hire date
